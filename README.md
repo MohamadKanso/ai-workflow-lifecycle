@@ -8,7 +8,7 @@ This project turns the AI workflow lifecycle into an interactive, animated produ
 
 ## Live Demo
 
-GitHub Pages is configured through the included workflow. After the first deployment finishes:
+GitHub Pages is published from the `gh-pages` branch:
 
 ```text
 https://mohamadkanso.github.io/ai-workflow-lifecycle/
